@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#263238">
+    <meta name="description" content="Mobilon futtathato aknakereso jatek.">
+    <title>Aknakereso</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell" aria-labelledby="game-title">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">PWA prototipus</p>
+          <h1 id="game-title">Aknakereso</h1>
+        </div>
+        <button class="icon-button" id="new-game-button" type="button" aria-label="Uj jatek">↻</button>
+      </section>
+
+      <section class="status-panel" aria-label="Jatek allapota">
+        <div class="metric">
+          <span class="metric-label">Akna</span>
+          <strong id="mine-count">010</strong>
+        </div>
+        <button class="face-button" id="face-button" type="button" aria-label="Uj jatek">🙂</button>
+        <div class="metric">
+          <span class="metric-label">Ido</span>
+          <strong id="timer">000</strong>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Jatek beallitasok">
+        <div class="segmented" role="group" aria-label="Nehezseg">
+          <button class="segment is-active" type="button" data-difficulty="easy">Kezdo</button>
+          <button class="segment" type="button" data-difficulty="medium">Kozepes</button>
+          <button class="segment" type="button" data-difficulty="hard">Halado</button>
+        </div>
+        <label class="flag-toggle">
+          <input id="flag-mode" type="checkbox">
+          <span>Zaszlo mod</span>
+        </label>
+      </section>
+
+      <section class="board-wrap">
+        <div id="board" class="board" role="grid" aria-label="Aknakereso tabla"></div>
+      </section>
+
+      <p class="hint" id="message" aria-live="polite">Erintes: felfedes. Hosszu nyomas: zaszlo.</p>
+    </main>
+  </body>
+</html>
